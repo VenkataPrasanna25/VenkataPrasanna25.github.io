@@ -428,6 +428,9 @@ body {
 
 <nav class="site-nav">
   <div class="nav-brand">✳ VENKATA PRASANNA<span>.</span></div>
+  <p class="hero-description">
+  AI & ML UNDERGRADUATE · GENERATIVE AI · INTELLIGENT SYSTEMS
+</p>
   <div class="nav-links">
     <a href="#about">ABOUT</a>
     <a href="#skills">SKILLS</a>
