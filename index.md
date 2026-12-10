@@ -378,6 +378,31 @@ blockquote {
     padding: 22px;
   }
 }
+
+/* REMOVE DEFAULT GITHUB PAGES THEME COLORS */
+
+.page-header {
+  display: none !important;
+}
+
+.main-content {
+  max-width: 1120px !important;
+  padding-top: 20px !important;
+}
+
+.site-footer {
+  background: transparent !important;
+  border-top: 1px solid #e5eaf3 !important;
+  color: #71809a !important;
+}
+
+body {
+  background:
+    radial-gradient(ellipse at 10% 5%, rgba(145,131,199,.12), transparent 32%),
+    radial-gradient(ellipse at 90% 35%, rgba(100,143,200,.10), transparent 35%),
+    #fbfcff !important;
+}
+
 </style>
 
 <nav class="site-nav">
