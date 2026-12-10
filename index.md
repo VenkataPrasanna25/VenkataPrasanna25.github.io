@@ -1,4 +1,161 @@
- <div align="center">
+---
+---
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+:root {
+  --ink: #263653;
+  --muted: #667895;
+  --blue: #5798e8;
+  --purple: #9583e9;
+  --surface: rgba(255,255,255,0.78);
+  --border: rgba(133,164,218,0.22);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif !important;
+  color: var(--ink) !important;
+  line-height: 1.8;
+  background:
+    radial-gradient(ellipse at 12% 8%, #d9edff 0%, transparent 38%),
+    radial-gradient(ellipse at 90% 25%, #e9e2ff 0%, transparent 35%),
+    radial-gradient(ellipse at 50% 85%, #e3f4ff 0%, transparent 40%),
+    #f7faff !important;
+}
+
+/* Subtle celestial atmosphere */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: -1;
+  background-image:
+    radial-gradient(2px 2px at 15% 20%, #8eb9ed 50%, transparent 100%),
+    radial-gradient(2px 2px at 80% 15%, #a99be8 50%, transparent 100%),
+    radial-gradient(1px 1px at 65% 55%, #8eb9ed 50%, transparent 100%),
+    radial-gradient(2px 2px at 30% 80%, #a99be8 50%, transparent 100%);
+  background-size: 240px 240px;
+  opacity: 0.45;
+}
+
+/* Keep theme containers transparent */
+main, .wrapper, .container, .page-content,
+.main-content, .markdown-body {
+  background: transparent !important;
+}
+
+/* Headings */
+h1, h2, h3, h4 {
+  font-family: 'Space Grotesk', sans-serif !important;
+  color: #344d79 !important;
+  letter-spacing: -0.035em;
+  line-height: 1.35;
+}
+
+h1 {
+  font-size: clamp(2rem, 5vw, 3.3rem) !important;
+}
+
+h2 {
+  margin-top: 2.8rem !important;
+  padding-bottom: 0.7rem;
+  border-bottom: 1px solid var(--border);
+}
+
+h3 {
+  margin-top: 2rem !important;
+  color: #536fa6 !important;
+}
+
+/* Body text */
+p, li {
+  color: var(--muted);
+  font-size: 0.97rem;
+}
+
+strong {
+  color: #354c76;
+}
+
+/* Links */
+a {
+  color: #4b82d0;
+  text-decoration: none !important;
+  transition: all 0.25s ease;
+}
+
+a:hover {
+  color: #876ed8;
+}
+
+/* Technology labels */
+code {
+  font-family: 'JetBrains Mono', monospace !important;
+  color: #526d9e !important;
+  background: #eaf1fc !important;
+  border: 1px solid #dce7f7;
+  border-radius: 7px;
+  padding: 3px 7px;
+}
+
+/* Quotes */
+blockquote {
+  background: rgba(255,255,255,0.65);
+  border-left: 3px solid #9a8ce5;
+  border-radius: 0 12px 12px 0;
+  padding: 12px 20px;
+}
+
+/* Images and badges */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+img[src*="shields.io"] {
+  transition: transform 0.25s ease;
+}
+
+img[src*="shields.io"]:hover {
+  transform: translateY(-3px);
+}
+
+/* Separators */
+hr {
+  border: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #b8c9ec, #c9b9f0, transparent);
+  margin: 2.5rem 0;
+}
+
+/* Lists */
+li {
+  margin-bottom: 7px;
+}
+
+/* Mobile readability */
+@media (max-width: 600px) {
+  body {
+    padding: 0 12px;
+  }
+
+  h2 {
+    font-size: 1.35rem;
+  }
+
+  p, li {
+    font-size: 0.92rem;
+  }
+}
+</style>
+
+<div align="center">
 
 # ✦ VENKATA PRASANNA'S DIGITAL UNIVERSE ✦
 
