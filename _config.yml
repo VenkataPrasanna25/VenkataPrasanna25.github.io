@@ -1,3 +1,9 @@
-title: Prasanna | AI/ML Portfolio
-description: AI/ML projects, technical skills, and my journey in Applied AI/ML Engineering.
-theme: jekyll-theme-cayman
+
+title: " VenkataPrasanna Buddi | AI/ML Portfolio"
+description: "AI/ML projects, technical skills, and my journey in Applied AI/ML Engineering."
+
+markdown: kramdown
+highlighter: rouge
+
+plugins:
+  - jekyll-seo-tag
