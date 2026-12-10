@@ -978,6 +978,15 @@ img {
 
       <div class="project-actions">
         <a class="action" href="https://github.com/VenkataPrasanna25/Smart-Farm-Market">EXPLORE REPOSITORY ↗</a>
+        <div class="project-actions">
+  <a  class="action" href="https://smart-farm-market-c4pckdsqvybfequkt49nvl.streamlit.app/" target="_blank" rel="noopener         noreferrer">
+    Launch App ↗
+  </a>
+
+  <a    class="action action-light" href="https://github.com/VenkataPrasanna25/Smart-Farm-Market" target="_blank" rel="noopener noreferrer">
+    View Source ↗
+  </a>
+</div>
       </div>
 
     </div>
