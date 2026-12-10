@@ -409,10 +409,25 @@ body {
 .project-tagline {
   display: none !important;
 }
+.hero-description {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 3px;
+  color: #6485b5;
+  margin-top: 14px;
+}
+
+.hero-tagline {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 1.05rem;
+  color: #65748b;
+  margin-top: 12px;
+}
 </style>
 
 <nav class="site-nav">
-  <div class="nav-brand">✳ PRASANNA<span>.</span></div>
+  <div class="nav-brand">✳ VENKATA PRASANNA<span>.</span></div>
   <div class="nav-links">
     <a href="#about">ABOUT</a>
     <a href="#skills">SKILLS</a>
@@ -425,6 +440,13 @@ body {
 <div class="hero">
   <div class="hero-kicker">PORTFOLIO · 2026 / 2027</div>
   <h1>Venkata<br><span>Prasanna.</span></h1>
+  <p class="hero-description">
+  AI / ML ENGINEER IN THE MAKING
+</p>
+
+<p class="hero-tagline">
+  Curiosity is my algorithm. Imagination is my interface.
+</p>
   <div class="hero-role">ARTIFICIAL INTELLIGENCE & MACHINE LEARNING</div>
   <p class="hero-copy">Curiosity is my algorithm. Imagination is my interface. Exploring Artificial Intelligence, building intelligent applications, and turning curious ideas into working projects.</p>
   <div class="hero-actions">
