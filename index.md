@@ -1,16 +1,17 @@
+
 ---
 ---
 
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap');
 
 :root {
-  --ink: #263653;
-  --muted: #667895;
-  --blue: #5798e8;
-  --purple: #9583e9;
-  --surface: rgba(255,255,255,0.78);
-  --border: rgba(133,164,218,0.22);
+  --ink: #263957;
+  --muted: #74829d;
+  --blue: #609ce8;
+  --purple: #9986e9;
+  --border: #e7ecf8;
+  --surface: rgba(255,255,255,.82);
 }
 
 html {
@@ -22,116 +23,259 @@ body {
   color: var(--ink) !important;
   line-height: 1.8;
   background:
-    radial-gradient(ellipse at 12% 8%, #d9edff 0%, transparent 38%),
-    radial-gradient(ellipse at 90% 25%, #e9e2ff 0%, transparent 35%),
-    radial-gradient(ellipse at 50% 85%, #e3f4ff 0%, transparent 40%),
-    #f7faff !important;
+    radial-gradient(ellipse at 5% 5%, #dceeff, transparent 35%),
+    radial-gradient(ellipse at 95% 20%, #eee7ff, transparent 35%),
+    radial-gradient(ellipse at 50% 90%, #e5f4ff, transparent 40%),
+    #f8faff !important;
 }
 
-/* Subtle celestial atmosphere */
-body::before {
-  content: "";
-  position: fixed;
-  inset: 0;
-  pointer-events: none;
-  z-index: -1;
-  background-image:
-    radial-gradient(2px 2px at 15% 20%, #8eb9ed 50%, transparent 100%),
-    radial-gradient(2px 2px at 80% 15%, #a99be8 50%, transparent 100%),
-    radial-gradient(1px 1px at 65% 55%, #8eb9ed 50%, transparent 100%),
-    radial-gradient(2px 2px at 30% 80%, #a99be8 50%, transparent 100%);
-  background-size: 240px 240px;
-  opacity: 0.45;
-}
-
-/* Keep theme containers transparent */
+/* Transparent theme containers */
 main, .wrapper, .container, .page-content,
 .main-content, .markdown-body {
   background: transparent !important;
 }
 
-/* Headings */
+/* Typography */
 h1, h2, h3, h4 {
   font-family: 'Space Grotesk', sans-serif !important;
-  color: #344d79 !important;
-  letter-spacing: -0.035em;
-  line-height: 1.35;
+  color: #354e78 !important;
+  letter-spacing: -1px;
 }
 
 h1 {
-  font-size: clamp(2rem, 5vw, 3.3rem) !important;
+  font-size: clamp(2.2rem, 5vw, 3.8rem) !important;
+  line-height: 1.2 !important;
 }
 
 h2 {
-  margin-top: 2.8rem !important;
-  padding-bottom: 0.7rem;
+  font-size: 1.7rem !important;
+  margin-top: 65px !important;
+  padding-bottom: 13px;
   border-bottom: 1px solid var(--border);
 }
 
 h3 {
-  margin-top: 2rem !important;
-  color: #536fa6 !important;
+  font-size: 1.25rem !important;
+  color: #526f9f !important;
 }
 
-/* Body text */
 p, li {
   color: var(--muted);
-  font-size: 0.97rem;
 }
 
 strong {
-  color: #354c76;
+  color: #354e78;
 }
 
-/* Links */
-a {
-  color: #4b82d0;
+/* Hero */
+.hero {
+  position: relative;
+  overflow: hidden;
+  text-align: center;
+  padding: 65px 25px 55px;
+  margin: 20px 0 45px;
+  border: 1px solid rgba(255,255,255,.9);
+  border-radius: 28px;
+  background:
+    radial-gradient(circle at 10% 10%, #e1f1ff, transparent 45%),
+    radial-gradient(circle at 90% 90%, #eee6ff, transparent 45%),
+    rgba(255,255,255,.75);
+  box-shadow: 0 15px 45px rgba(106,135,190,.10);
+}
+
+.hero-label {
+  display: inline-block;
+  padding: 7px 17px;
+  border-radius: 30px;
+  background: #edf3ff;
+  color: #6285c0;
+  font: 500 11px 'JetBrains Mono', monospace;
+  letter-spacing: 1.5px;
+}
+
+.hero h1 {
+  margin: 24px 0 10px;
+  color: #344d78 !important;
+}
+
+.hero-subtitle {
+  color: #7d75bb;
+  font-weight: 700;
+  letter-spacing: 2px;
+  font-size: 13px;
+}
+
+.hero-description {
+  max-width: 600px;
+  margin: 20px auto;
+  font-size: 15px;
+}
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 23px;
+  margin: 8px 5px;
+  border-radius: 30px;
+  color: white !important;
+  background: linear-gradient(110deg, #619fe9, #9885e8);
+  box-shadow: 0 7px 20px rgba(105,135,210,.2);
+  font-weight: 700;
+  font-size: 13px;
   text-decoration: none !important;
-  transition: all 0.25s ease;
+  transition: all .25s ease;
 }
 
-a:hover {
-  color: #876ed8;
+.btn:hover {
+  color: white !important;
+  transform: translateY(-4px);
+  box-shadow: 0 12px 26px rgba(105,135,210,.3);
 }
 
-/* Technology labels */
-code {
-  font-family: 'JetBrains Mono', monospace !important;
-  color: #526d9e !important;
-  background: #eaf1fc !important;
-  border: 1px solid #dce7f7;
-  border-radius: 7px;
-  padding: 3px 7px;
+.btn-outline {
+  color: #6588c5 !important;
+  background: white;
+  border: 1px solid #dce6f8;
+  box-shadow: 0 5px 16px rgba(100,130,190,.07);
+}
+
+.btn-outline:hover {
+  color: #826fca !important;
+  background: #f5f4ff;
+}
+
+/* Section labels */
+.section-label {
+  color: #9383d9;
+  font: 500 11px 'JetBrains Mono', monospace;
+  letter-spacing: 2px;
+}
+
+/* Glass cards */
+.card {
+  background: var(--surface);
+  border: 1px solid rgba(255,255,255,.95);
+  border-radius: 21px;
+  padding: 26px;
+  margin: 20px 0;
+  box-shadow: 0 9px 30px rgba(100,126,180,.09);
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(100,126,180,.15);
+}
+
+.card p {
+  font-size: 14px;
+}
+
+.card h3 {
+  margin-top: 8px !important;
+}
+
+/* Project cards */
+.project-number {
+  color: #9b8be0;
+  font: 500 11px 'JetBrains Mono', monospace;
+  letter-spacing: 1.5px;
+}
+
+.project-icon {
+  font-size: 27px;
+}
+
+.project-title {
+  margin: 8px 0;
+  font-size: 21px;
+}
+
+.project-description {
+  font-size: 14px;
+}
+
+/* Technology tags */
+.tag {
+  display: inline-block;
+  padding: 5px 11px;
+  margin: 4px 3px 4px 0;
+  border-radius: 8px;
+  background: #edf3ff;
+  border: 1px solid #e0eafb;
+  color: #6480b0;
+  font: 11px 'JetBrains Mono', monospace;
+}
+
+/* Skill cards */
+.skill-card {
+  background: rgba(255,255,255,.8);
+  border: 1px solid var(--border);
+  border-radius: 17px;
+  padding: 20px;
+  margin: 12px 0;
+}
+
+.skill-card h3 {
+  margin-top: 0 !important;
+  font-size: 16px !important;
+}
+
+/* Certification */
+.certificate {
+  background: linear-gradient(120deg, #f0f5ff, #f5f0ff);
+  border: 1px solid #e3e7fa;
+  border-radius: 20px;
+  padding: 28px;
+  margin: 20px 0;
+}
+
+/* Highlight */
+.highlight {
+  color: #6589ca;
+  font-weight: 700;
 }
 
 /* Quotes */
 blockquote {
-  background: rgba(255,255,255,0.65);
-  border-left: 3px solid #9a8ce5;
-  border-radius: 0 12px 12px 0;
-  padding: 12px 20px;
+  background: rgba(255,255,255,.75);
+  border-left: 4px solid #9a8be3;
+  border-radius: 0 14px 14px 0;
+  padding: 14px 22px;
 }
 
-/* Images and badges */
-img {
-  max-width: 100%;
-  height: auto;
+/* Links */
+a {
+  transition: all .2s ease;
 }
 
-img[src*="shields.io"] {
-  transition: transform 0.25s ease;
+/* Technology code */
+code {
+  font-family: 'JetBrains Mono', monospace !important;
+  color: #5c78ac !important;
+  background: #edf3ff !important;
+  border: 1px solid #e0eafb;
+  border-radius: 7px;
+  padding: 4px 8px;
 }
 
-img[src*="shields.io"]:hover {
-  transform: translateY(-3px);
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 35px 15px;
+  border-radius: 22px;
+  background: linear-gradient(120deg, #e8f3ff, #f0ebff);
+  margin-top: 45px;
 }
 
-/* Separators */
+/* Dividers */
 hr {
   border: 0;
   height: 1px;
-  background: linear-gradient(90deg, transparent, #b8c9ec, #c9b9f0, transparent);
-  margin: 2.5rem 0;
+  background: linear-gradient(90deg, transparent, #bdcbed, #c8b9ef, transparent);
+  margin: 40px 0;
 }
 
 /* Lists */
@@ -139,43 +283,68 @@ li {
   margin-bottom: 7px;
 }
 
-/* Mobile readability */
-@media (max-width: 600px) {
-  body {
-    padding: 0 12px;
+/* Responsive */
+@media(max-width: 600px) {
+  .hero {
+    padding: 45px 17px;
+  }
+
+  .card {
+    padding: 19px;
   }
 
   h2 {
-    font-size: 1.35rem;
+    font-size: 1.4rem !important;
+    margin-top: 45px !important;
   }
 
-  p, li {
-    font-size: 0.92rem;
+  .btn {
+    padding: 11px 17px;
+    font-size: 12px;
   }
 }
 </style>
 
-<div align="center">
+<div class="hero">
 
-# ✦ VENKATA PRASANNA'S DIGITAL UNIVERSE ✦
+  <span class="hero-label">✦ WELCOME TO MY DIGITAL UNIVERSE ✦</span>
 
-### `AI / ML ENGINEER IN THE MAKING`
+  <h1>Venkata Prasanna</h1>
 
-**Curiosity is my algorithm. Imagination is my interface.**
+  <div class="hero-subtitle">
+    AI / ML ENGINEER IN THE MAKING
+  </div>
 
-Exploring Artificial Intelligence, building intelligent applications,  
-and turning curious ideas into working projects.
+  <p class="hero-description">
+    Curiosity is my algorithm. Imagination is my interface.
+    <br>
+    Exploring Artificial Intelligence, building intelligent applications,
+    and turning curious ideas into working projects.
+  </p>
 
-<br>
+  <a class="btn" href="#projects">Explore My Projects ↓</a>
 
-[![GitHub](https://img.shields.io/badge/GitHub-Explore%20My%20Code-172554?style=for-the-badge&logo=github)](https://github.com/VenkataPrasanna25)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/venkata-prasanna-buddi-686743362)
+  <a class="btn btn-outline" href="https://github.com/VenkataPrasanna25">
+    GitHub Profile ↗
+  </a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:9BE7FF,50:75BFFF,100:C6B7FF&height=130&section=header" width="100%"/>
+  <a class="btn btn-outline" href="https://www.linkedin.com/in/venkata-prasanna-buddi-686743362">
+    LinkedIn ↗
+  </a>
+
+  <p style="font-size:12px;letter-spacing:3px;color:#9b91cf;margin-top:28px;">
+    ✧ LEARN · BUILD · EXPLORE · CREATE ✧
+  </p>
 
 </div>
 
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:9BE7FF,50:75BFFF,100:C6B7FF&height=100&section=header" width="100%" alt="Celestial blue banner"/>
+</div>
+
 ## ✧ 01 — ABOUT THE EXPLORER
+
+<div class="card">
 
 Hello! I'm **Prasanna**, an undergraduate student pursuing B.Tech in Artificial Intelligence and Machine Learning.
 
@@ -183,176 +352,300 @@ I enjoy exploring intelligent systems, experimenting with Generative AI, and dev
 
 My journey combines continuous learning, experimentation, and building things that make technology meaningful.
 
-> *Learning today. Engineering tomorrow. Exploring beyond.*
+<blockquote>
+  Learning today. Engineering tomorrow. Exploring beyond.
+</blockquote>
 
----
+</div>
 
 ## ✧ 02 — MY TECH CONSTELLATION
 
-<div align="center">
+<div class="skill-card">
 
-### Languages & Programming
+### 01. Languages & Programming
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+<span class="tag">Python</span>
 
-### AI & Intelligent Systems
+</div>
 
-![Machine Learning](https://img.shields.io/badge/Machine%20Learning-6554C0?style=for-the-badge)
-![Generative AI](https://img.shields.io/badge/Generative%20AI-8A63D2?style=for-the-badge)
-![LLMs](https://img.shields.io/badge/Large%20Language%20Models-5677C8?style=for-the-badge)
-![NLP](https://img.shields.io/badge/NLP-3978B8?style=for-the-badge)
+<div class="skill-card">
 
-### Tools & Technologies
+### 02. AI & Intelligent Systems
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![OpenAI API](https://img.shields.io/badge/OpenAI%20API-412991?style=for-the-badge&logo=openai&logoColor=white)
+<span class="tag">Machine Learning</span>
+<span class="tag">Generative AI</span>
+<span class="tag">Large Language Models</span>
+<span class="tag">NLP</span>
+
+</div>
+
+<div class="skill-card">
+
+### 03. Tools & Technologies
+
+<span class="tag">Git</span>
+<span class="tag">GitHub</span>
+<span class="tag">Streamlit</span>
+<span class="tag">OpenAI API</span>
 
 </div>
 
 ---
+
+<span class="section-label">✦ SELECTED WORKS · 04 PROJECTS</span>
 
 ## ✧ 03 — PROJECT GALAXY
 
 A collection of experiments, ideas, and intelligent applications.
 
-### 🪐 01. ExoFinder — AI-Powered Exoplanet Classification
+<a id="projects"></a>
 
-**Exploring distant worlds through Machine Learning.**
+<div class="card">
 
-An interactive application that uses a Random Forest classifier to analyze astronomical observations and identify potential exoplanet candidates and false positives.
+  <span class="project-number">PROJECT 01 · MACHINE LEARNING</span>
 
-- NASA Kepler dataset exploration
-- Data preprocessing and feature engineering
-- Random Forest classification
-- Prediction probabilities and model evaluation
-- Interactive Streamlit dashboard
+  <div class="project-icon">🪐</div>
 
-**Technology stack**
+  <h3 class="project-title">ExoFinder</h3>
 
-`Python` `Pandas` `NumPy` `Scikit-learn` `Matplotlib` `Streamlit` `Joblib`
+  **AI-Powered Exoplanet Classification**
 
-**Model accuracy: 82.44%**
+  An interactive application that uses a Random Forest classifier to analyze astronomical observations and identify potential exoplanet candidates and false positives.
 
-<div align="center">
+  <p><strong>What it does</strong></p>
 
-[![Explore Repository](https://img.shields.io/badge/EXPLORE%20PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/VenkataPrasanna25/ExoFinder)
-[![Launch App](https://img.shields.io/badge/LAUNCH%20EXOFINDER-7C3AED?style=for-the-badge&logo=streamlit&logoColor=white)](https://exofinder-2jniy9tnujugcl3lbfhqlp.streamlit.app/)
+  - NASA Kepler dataset exploration
+  - Data preprocessing and feature engineering
+  - Random Forest classification
+  - Prediction probabilities and model evaluation
+  - Interactive Streamlit dashboard
+
+  <p><strong>Technology stack</strong></p>
+
+  <span class="tag">Python</span>
+  <span class="tag">Pandas</span>
+  <span class="tag">NumPy</span>
+  <span class="tag">Scikit-learn</span>
+  <span class="tag">Matplotlib</span>
+  <span class="tag">Streamlit</span>
+  <span class="tag">Joblib</span>
+
+  <div style="background:#edf3ff;border-radius:12px;padding:13px;margin:18px 0;">
+    <strong>Model accuracy</strong>
+    <span style="color:#6288cb;font-size:23px;font-weight:800;">82.44%</span>
+  </div>
+
+  <a class="btn" href="https://github.com/VenkataPrasanna25/ExoFinder">
+    Explore Repository ↗
+  </a>
+
+  <a class="btn btn-outline" href="https://exofinder-2jniy9tnujugcl3lbfhqlp.streamlit.app/">
+    Launch Application ✦
+  </a>
 
 </div>
 
-### 🤖 02. LLM-Based Document Classifier
+<div class="card">
 
-**Giving documents an intelligent way to organize themselves.**
+  <span class="project-number">PROJECT 02 · GENERATIVE AI</span>
 
-A Python application that uses a Large Language Model to analyze document content and predict suitable categories.
+  <div class="project-icon">🤖</div>
 
-- LLM-powered document analysis
-- OpenAI API integration
-- Document classification workflow
-- Sample inputs and outputs
+  <h3 class="project-title">LLM-Based Document Classifier</h3>
 
-**Technology stack**
+  **Giving documents an intelligent way to organize themselves.**
 
-`Python` `LLMs` `OpenAI API`
+  A Python application that uses a Large Language Model to analyze document content and predict suitable categories.
 
-[![Explore Repository](https://img.shields.io/badge/VIEW%20PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/VenkataPrasanna25/LLM-Based-Document-Classifier)
+  <p><strong>Key features</strong></p>
 
-### 💬 03. Sentiment Analysis using Python
+  - LLM-powered document analysis
+  - OpenAI API integration
+  - Document classification workflow
+  - Sample inputs and outputs
 
-**Understanding the emotion behind words.**
+  <p><strong>Technology stack</strong></p>
 
-A Python-based NLP project that analyzes text and classifies sentiment into positive, negative, or neutral categories.
+  <span class="tag">Python</span>
+  <span class="tag">LLMs</span>
+  <span class="tag">OpenAI API</span>
 
-- Text sentiment classification
-- Natural Language Processing concepts
-- Python-based implementation
+  <a class="btn" href="https://github.com/VenkataPrasanna25/LLM-Based-Document-Classifier">
+    Explore Repository ↗
+  </a>
 
-**Technology stack**
+</div>
 
-`Python` `NLP` `Sentiment Analysis`
+<div class="card">
 
-[![Explore Repository](https://img.shields.io/badge/VIEW%20PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/VenkataPrasanna25/Sentiment-Analysis)
+  <span class="project-number">PROJECT 03 · NATURAL LANGUAGE PROCESSING</span>
 
-### 🌱 04. Smart Farm Market — Multilingual Agricultural Marketplace
+  <div class="project-icon">💬</div>
 
-**Connecting farmers and buyers through technology.**
+  <h3 class="project-title">Sentiment Analysis using Python</h3>
 
-A Python and Streamlit-based agricultural marketplace designed to make agricultural services and market information more accessible.
+  **Understanding the emotion behind words.**
 
-- Farmer Portal
-- Buyer Portal
-- Market Intelligence
-- Telugu language support
-- Multilingual interface for agricultural information
+  A Python-based NLP project that analyzes text and classifies sentiment into positive, negative, or neutral categories.
 
-**Technology stack**
+  <p><strong>Key features</strong></p>
 
-`Python` `Streamlit` `Pandas` `SQLite` *(verify database implementation before retaining)*
+  - Text sentiment classification
+  - Natural Language Processing concepts
+  - Python-based implementation
 
-<div align="center">
+  <p><strong>Technology stack</strong></p>
 
-[![Explore Repository](https://img.shields.io/badge/EXPLORE%20PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/VenkataPrasanna25/Smart-Farm-Market)
+  <span class="tag">Python</span>
+  <span class="tag">NLP</span>
+  <span class="tag">Sentiment Analysis</span>
+
+  <a class="btn" href="https://github.com/VenkataPrasanna25/Sentiment-Analysis">
+    Explore Repository ↗
+  </a>
+
+</div>
+
+<div class="card">
+
+  <span class="project-number">PROJECT 04 · AGRICULTURAL TECHNOLOGY</span>
+
+  <div class="project-icon">🌱</div>
+
+  <h3 class="project-title">Smart Farm Market</h3>
+
+  **A Multilingual Agricultural Marketplace**
+
+  A Python and Streamlit-based agricultural marketplace designed to make agricultural services and market information more accessible.
+
+  <p><strong>Key features</strong></p>
+
+  - Farmer Portal
+  - Buyer Portal
+  - Market Intelligence
+  - Telugu language support
+  - Multilingual interface for agricultural information
+
+  <p><strong>Technology stack</strong></p>
+
+  <span class="tag">Python</span>
+  <span class="tag">Streamlit</span>
+  <span class="tag">Pandas</span>
+  <span class="tag">SQLite</span>
+
+  <a class="btn" href="https://github.com/VenkataPrasanna25/Smart-Farm-Market">
+    Explore Repository ↗
+  </a>
 
 </div>
 
 ---
 
+<span class="section-label">✦ LEARNING · RECOGNITION</span>
+
 ## ✧ 04 — CERTIFICATIONS & ACHIEVEMENTS
 
-### 🤖 AgentVerse Workshop
+<div class="certificate">
 
-Participated in an AI-focused workshop conducted by AyuSystems, working with AI agent concepts and developing document classification and sentiment analysis agents.
-### 🤖 AgentVerse — AI Workshop
+  <div class="project-icon">🏆</div>
 
-**In association with:** AYUSYSTEMS  
-**Event supported by:** KSR Data Vision
+  <h3>AgentVerse — AI Workshop</h3>
 
-Participated in an AI-focused workshop involving the development of intelligent agents.
+  **In association with AYUSYSTEMS**
 
-**Projects developed:**
-- Document Classification Agent
-- Sentiment Analysis Agent
+  Event supported by KSR Data Vision.
 
-**Credential:** Physical Certificate
+  Participated in an AI-focused workshop involving the development of intelligent agents.
+
+  **Projects developed:**
+
+  - Document Classification Agent
+  - Sentiment Analysis Agent
+
+  <p><strong>Credential:</strong> Physical Certificate</p>
+
+  <span class="tag">Artificial Intelligence</span>
+  <span class="tag">AI Agents</span>
+  <span class="tag">Document Classification</span>
+  <span class="tag">Sentiment Analysis</span>
+
+</div>
 
 ---
 
 ## ✧ 05 — ACADEMIC JOURNEY
 
-🎓 **B.Tech — Artificial Intelligence and Machine Learning**
+<div class="card">
 
-Currently pursuing undergraduate studies.
+  <div class="project-icon">🎓</div>
 
-Building foundations in programming, machine learning, intelligent systems, NLP, and practical application development.
+  <h3>B.Tech — Artificial Intelligence and Machine Learning</h3>
+
+  **Undergraduate Studies**
+
+  Currently pursuing undergraduate studies in Artificial Intelligence and Machine Learning.
+
+  Building foundations in:
+
+  - Programming and problem solving
+  - Machine Learning
+  - Intelligent Systems
+  - Natural Language Processing
+  - Practical application development
+
+</div>
 
 ---
 
 ## ✧ 06 — CURRENT MISSION
 
-- Strengthening Python and AI/ML fundamentals
-- Exploring Generative AI and LLM applications
-- Developing practical AI-powered applications
-- Improving software development and coding practices
-- Exploring research opportunities in AI/ML
+<div class="card">
+
+  <p>✦ Strengthening Python and AI/ML fundamentals</p>
+
+  <p>✦ Exploring Generative AI and LLM applications</p>
+
+  <p>✦ Developing practical AI-powered applications</p>
+
+  <p>✦ Improving software development and coding practices</p>
+
+  <p>✦ Exploring research opportunities in AI/ML</p>
+
+</div>
 
 ---
 
+<span class="section-label">✦ LET'S CONNECT</span>
+
 ## ✧ 07 — FIND ME IN THE DIGITAL UNIVERSE
 
+<div class="footer">
+
+  <h2 style="border:0;margin-top:0!important;">Let's Connect ✦</h2>
+
+  <p>
+    Always learning, creating, and exploring new possibilities
+    in the world of Artificial Intelligence.
+  </p>
+
+  <a class="btn" href="https://github.com/VenkataPrasanna25">
+    GitHub ↗
+  </a>
+
+  <a class="btn btn-outline" href="https://www.linkedin.com/in/venkata-prasanna-buddi-686743362">
+    LinkedIn ↗
+  </a>
+
+  <p style="margin-top:28px;font-size:13px;">
+    Building one idea at a time, somewhere between code and curiosity.
+  </p>
+
+  <p style="color:#8e82c9;font-size:12px;letter-spacing:2px;">
+    ✦ END OF TRANSMISSION · MORE TO EXPLORE ✦
+  </p>
+
+</div>
+
 <div align="center">
-
-[![GitHub](https://img.shields.io/badge/GITHUB-171717?style=for-the-badge&logo=github)](https://github.com/VenkataPrasanna25)
-
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/venkata-prasanna-buddi-686743362)
-
-<br>
-
-*Building one idea at a time, somewhere between code and curiosity.*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:C6B7FF,50:75BFFF,100:9BE7FF&height=120&section=footer" width="100%"/>
-
-**✦ END OF TRANSMISSION · MORE TO EXPLORE ✦**
-
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:C6B7FF,50:75BFFF,100:9BE7FF&height=110&section=footer" width="100%" alt="Celestial footer banner"/>
 </div>
