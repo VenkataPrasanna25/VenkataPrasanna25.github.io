@@ -1,7 +1,6 @@
+ <div align="center">
 
-<div align="center">
-
-# ✦    VENKATA PRASANNA'S DIGITAL UNIVERSE ✦
+# ✦ VENKATA PRASANNA'S DIGITAL UNIVERSE ✦
 
 ### `AI / ML ENGINEER IN THE MAKING`
 
@@ -23,9 +22,9 @@ and turning curious ideas into working projects.
 
 Hello! I'm **Prasanna**, an undergraduate student pursuing B.Tech in Artificial Intelligence and Machine Learning.
 
-I enjoy exploring how intelligent systems work, experimenting with Generative AI, and creating practical applications through code.
+I enjoy exploring intelligent systems, experimenting with Generative AI, and developing practical applications through code.
 
-My journey is a combination of continuous learning, experimentation, and building things that make technology meaningful.
+My journey combines continuous learning, experimentation, and building things that make technology meaningful.
 
 > *Learning today. Engineering tomorrow. Exploring beyond.*
 
@@ -44,11 +43,13 @@ My journey is a combination of continuous learning, experimentation, and buildin
 ![Machine Learning](https://img.shields.io/badge/Machine%20Learning-6554C0?style=for-the-badge)
 ![Generative AI](https://img.shields.io/badge/Generative%20AI-8A63D2?style=for-the-badge)
 ![LLMs](https://img.shields.io/badge/Large%20Language%20Models-5677C8?style=for-the-badge)
+![NLP](https://img.shields.io/badge/NLP-3978B8?style=for-the-badge)
 
 ### Tools & Technologies
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 ![OpenAI API](https://img.shields.io/badge/OpenAI%20API-412991?style=for-the-badge&logo=openai&logoColor=white)
 
 </div>
@@ -117,29 +118,71 @@ A Python-based NLP project that analyzes text and classifies sentiment into posi
 
 [![Explore Repository](https://img.shields.io/badge/VIEW%20PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/VenkataPrasanna25/Sentiment-Analysis)
 
+### 🌱 04. Smart Farm Market — Multilingual Agricultural Marketplace
+
+**Connecting farmers and buyers through technology.**
+
+A Python and Streamlit-based agricultural marketplace designed to make agricultural services and market information more accessible.
+
+- Farmer Portal
+- Buyer Portal
+- Market Intelligence
+- Telugu language support
+- Multilingual interface for agricultural information
+
+**Technology stack**
+
+`Python` `Streamlit` `Pandas` `SQLite` *(verify database implementation before retaining)*
+
+<div align="center">
+
+[![Explore Repository](https://img.shields.io/badge/EXPLORE%20PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/VenkataPrasanna25/Smart-Farm-Market)
+
+</div>
+
 ---
 
-## ✧ 04 — ACADEMIC JOURNEY
+## ✧ 04 — CERTIFICATIONS & ACHIEVEMENTS
+
+### 🤖 AgentVerse Workshop
+
+Participated in an AI-focused workshop conducted by AyuSystems, working with AI agent concepts and developing document classification and sentiment analysis agents.
+### 🤖 AgentVerse — AI Workshop
+
+**In association with:** AYUSYSTEMS  
+**Event supported by:** KSR Data Vision
+
+Participated in an AI-focused workshop involving the development of intelligent agents.
+
+**Projects developed:**
+- Document Classification Agent
+- Sentiment Analysis Agent
+
+**Credential:** Physical Certificate
+
+---
+
+## ✧ 05 — ACADEMIC JOURNEY
 
 🎓 **B.Tech — Artificial Intelligence and Machine Learning**
 
-Currently pursuing **V Semester**.
+Currently pursuing undergraduate studies.
 
-Building foundations in programming, machine learning, intelligent systems, and practical application development.
+Building foundations in programming, machine learning, intelligent systems, NLP, and practical application development.
 
 ---
 
-## ✧ 05 — CURRENT MISSION
+## ✧ 06 — CURRENT MISSION
 
 - Strengthening Python and AI/ML fundamentals
 - Exploring Generative AI and LLM applications
-- Building meaningful, practical projects
-- Developing skills in Applied AI/ML Engineering
-- Learning continuously through experimentation
+- Developing practical AI-powered applications
+- Improving software development and coding practices
+- Exploring research opportunities in AI/ML
 
 ---
 
-## ✧ 06 — FIND ME IN THE DIGITAL UNIVERSE
+## ✧ 07 — FIND ME IN THE DIGITAL UNIVERSE
 
 <div align="center">
 
