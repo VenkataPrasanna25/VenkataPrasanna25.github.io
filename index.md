@@ -402,7 +402,13 @@ body {
     radial-gradient(ellipse at 90% 35%, rgba(100,143,200,.10), transparent 35%),
     #fbfcff !important;
 }
+.page-header {
+  display: none !important;
+}
 
+.project-tagline {
+  display: none !important;
+}
 </style>
 
 <nav class="site-nav">
